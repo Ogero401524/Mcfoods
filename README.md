@@ -4,6 +4,8 @@ Simple enterprise app gatewaysMpesa in v1, custom clone dynamic mod using codevi
 
 > Built with **Lovable** (CodeVibe Engineering) — React + Vite + Tailwind + Supabase
 
+[![CI](https://github.com/Ogero401524/Mcfoods/actions/workflows/ci.yml/badge.svg)](https://github.com/Ogero401524/Mcfoods/actions/workflows/ci.yml)
+
 ---
 
 ## 🚀 Quick Start (Copy-Paste Ready)
@@ -195,6 +197,23 @@ npm test
 # Watch mode
 npm run test:watch
 ```
+
+---
+
+## ⚙️ Continuous Integration
+
+This project uses **GitHub Actions CI** (`.github/workflows/ci.yml`).
+
+The workflow runs automatically on every **push** and **pull request**:
+
+| Step | Command | Behaviour |
+|------|---------|-----------|
+| Install | `npm ci` / `npm install` | Uses lockfile when present |
+| Lint | `npm run lint` | Skipped gracefully if script is absent |
+| Test | `npm test` | Skipped gracefully if script is absent |
+| Build | `npm run build` | **Required** — workflow fails if build fails |
+
+Dependencies are cached between runs for faster feedback.
 
 ---
 
